@@ -1,0 +1,2699 @@
+{
+  "catalogVersion": 1,
+  "products": [
+    {
+      "barcode": "4807770275586",
+      "name": "Lucky Me! Pancit Canton Original 60g",
+      "category": "Noodles",
+      "price": 17.0
+    },
+    {
+      "barcode": "4807770270123",
+      "name": "Lucky Me! Pancit Canton Kalamansi 60g",
+      "category": "Noodles",
+      "price": 17.0
+    },
+    {
+      "barcode": "4807770271229",
+      "name": "Lucky Me! Pancit Canton Extra Hot Chili 60g",
+      "category": "Noodles",
+      "price": 17.0
+    },
+    {
+      "barcode": "4807770273711",
+      "name": "Lucky Me! Pancit Canton Sweet & Spicy 80g",
+      "category": "Noodles",
+      "price": 20.0
+    },
+    {
+      "barcode": "4807770270291",
+      "name": "Lucky Me! Pancit Canton Chilimansi 60g",
+      "category": "Noodles",
+      "price": 17.0
+    },
+    {
+      "barcode": "4807770600043",
+      "name": "Lucky Me! Pancit Canton BBQ",
+      "category": "Noodles",
+      "price": 17.0
+    },
+    {
+      "barcode": "4807770270000",
+      "name": "Lucky Me! Instant Mami Chicken 55g",
+      "category": "Noodles",
+      "price": 14.0
+    },
+    {
+      "barcode": "4807770271601",
+      "name": "Lucky Me! Go Cup Special Beef 40g",
+      "category": "Noodles",
+      "price": 25.0
+    },
+    {
+      "barcode": "4807770272813",
+      "name": "Lucky Me! La Paz Batchoy 55g",
+      "category": "Noodles",
+      "price": 15.0
+    },
+    {
+      "barcode": "4807770270017",
+      "name": "Lucky Me! Instant Mami Beef 55g",
+      "category": "Noodles",
+      "price": 14.0
+    },
+    {
+      "barcode": "4807770271175",
+      "name": "Lucky Me! Go Cup Bulalo 40g",
+      "category": "Noodles",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800016552113",
+      "name": "Nissin Cup Noodles Seafood 60g",
+      "category": "Noodles",
+      "price": 32.0
+    },
+    {
+      "barcode": "4800016561436",
+      "name": "Payless Xtra Big Pancit Canton Sweet & Spicy 130g",
+      "category": "Noodles",
+      "price": 22.0
+    },
+    {
+      "barcode": "4800016555992",
+      "name": "Payless Xtra Big Pancit Canton Original 130g",
+      "category": "Noodles",
+      "price": 22.0
+    },
+    {
+      "barcode": "4800016556807",
+      "name": "Payless Xtra Big Pancit Canton Hot Chili 120g",
+      "category": "Noodles",
+      "price": 22.0
+    },
+    {
+      "barcode": "8801043005838",
+      "name": "Shin Ramyun Gourmet Spicy Cup 68g",
+      "category": "Noodles",
+      "price": 65.0
+    },
+    {
+      "barcode": "8801043150620",
+      "name": "Shin Ramyun Noodle Soup Pack 120g",
+      "category": "Noodles",
+      "price": 55.0
+    },
+    {
+      "barcode": "8801073110502",
+      "name": "Samyang Buldak Hot Chicken Ramen 140g",
+      "category": "Noodles",
+      "price": 75.0
+    },
+    {
+      "barcode": "8801073141896",
+      "name": "Samyang Carbonara Buldak Ramen 130g",
+      "category": "Noodles",
+      "price": 78.0
+    },
+    {
+      "barcode": "4806504770779",
+      "name": "Mega Sardines in Tomato Sauce 155g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "4806504710355",
+      "name": "Mega Sardines in Tomato Sauce 425g",
+      "category": "Canned Goods",
+      "price": 68.0
+    },
+    {
+      "barcode": "4806504710362",
+      "name": "Mega Sardines in Tomato Sauce with Chili 425g",
+      "category": "Canned Goods",
+      "price": 68.0
+    },
+    {
+      "barcode": "0748485700021",
+      "name": "555 Tuna Afritada 155g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "4800249008777",
+      "name": "San Marino Corned Tuna",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800249006674",
+      "name": "San Marino Chili Corned Tuna 180g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "4800249006698",
+      "name": "San Marino Light Tuna Flakes in Veg Oil 180g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "0748485800431",
+      "name": "Argentina Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 40.0
+    },
+    {
+      "barcode": "0748485804057",
+      "name": "Argentina Ready-To-Use Giniling 100g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "0748485804170",
+      "name": "Argentina Ready-To-Use Giniling 150g",
+      "category": "Canned Goods",
+      "price": 40.0
+    },
+    {
+      "barcode": "4800249038941",
+      "name": "CDO Beef Loaf 150g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "4800249886009",
+      "name": "CDO Ulam Burger Regular 6pcs 228g",
+      "category": "Canned Goods",
+      "price": 78.0
+    },
+    {
+      "barcode": "4808887030013",
+      "name": "Purefoods Luncheon Meat 230g",
+      "category": "Canned Goods",
+      "price": 112.0
+    },
+    {
+      "barcode": "4808887000016",
+      "name": "Purefoods Vienna Sausage 230g",
+      "category": "Canned Goods",
+      "price": 58.0
+    },
+    {
+      "barcode": "4800163443043",
+      "name": "Ligo Sardines in Tomato Sauce (Green) 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "4800163000048",
+      "name": "Ligo Sardines with Chili (Red) 155g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800163000031",
+      "name": "Ligo Sardines in Tomato Sauce Reg (Green) 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "0748485200019",
+      "name": "555 Sardines in Tomato Sauce (Green) 155g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "0748485200026",
+      "name": "555 Sardines Hot & Spicy (Red) 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "4800527629083",
+      "name": "Young's Town Sardines in Tomato Sauce 155g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800527629656",
+      "name": "Young's Town Ulam Mechado 155g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800154568618",
+      "name": "Uni-Pak Sardines in Tomato Sauce 155g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800154568625",
+      "name": "Uni-Pak Sardines with Chili 155g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "4806504710157",
+      "name": "Mega Spanish Sardines 155g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "0857451000239",
+      "name": "Mega Extra Hot Sardines 155g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "0857451000482",
+      "name": "Mega Fried Sardines Hot & Spicy 155g",
+      "category": "Canned Goods",
+      "price": 35.0
+    },
+    {
+      "barcode": "0096785013113",
+      "name": "Saba Mackerel in Natural Oil 425g",
+      "category": "Canned Goods",
+      "price": 68.0
+    },
+    {
+      "barcode": "0096785013120",
+      "name": "Saba Mackerel in Natural Oil 200g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "4800134200194",
+      "name": "Master Sardines in Tomato Sauce with Chili 155g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "0748485102245",
+      "name": "Century Tuna Flakes in Vegetable Oil 95g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "0748485100401",
+      "name": "Century Tuna Flakes in Oil 155g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "0748485100418",
+      "name": "Century Tuna Flakes Hot & Spicy 155g",
+      "category": "Canned Goods",
+      "price": 43.0
+    },
+    {
+      "barcode": "0748485100098",
+      "name": "Century Tuna Flakes Hot & Spicy 180g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "0748485100081",
+      "name": "Century Tuna Chunks in Soya Oil 184g",
+      "category": "Canned Goods",
+      "price": 65.0
+    },
+    {
+      "barcode": "0748485100074",
+      "name": "Century Tuna Solid in Vegetable Oil 184g",
+      "category": "Canned Goods",
+      "price": 95.0
+    },
+    {
+      "barcode": "0748485100067",
+      "name": "Century Tuna Solid in Water 184g",
+      "category": "Canned Goods",
+      "price": 95.0
+    },
+    {
+      "barcode": "0748485100135",
+      "name": "Century Tuna Afritada Style 180g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "0748485100142",
+      "name": "Century Tuna Mechado Style 180g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "0748485100166",
+      "name": "Century Tuna Caldereta Style 180g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "0748485100326",
+      "name": "Century Tuna Flakes in Oil 420g",
+      "category": "Canned Goods",
+      "price": 95.0
+    },
+    {
+      "barcode": "0748485102351",
+      "name": "Century Corned Tuna 100g",
+      "category": "Canned Goods",
+      "price": 22.0
+    },
+    {
+      "barcode": "0748485102337",
+      "name": "Century Corned Tuna 150g",
+      "category": "Canned Goods",
+      "price": 29.0
+    },
+    {
+      "barcode": "0748485102344",
+      "name": "Century Chili Corned Tuna 150g",
+      "category": "Canned Goods",
+      "price": 29.0
+    },
+    {
+      "barcode": "0748485102313",
+      "name": "Century Corned Tuna 180g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "0748485102320",
+      "name": "Century Chili Corned Tuna 180g",
+      "category": "Canned Goods",
+      "price": 35.0
+    },
+    {
+      "barcode": "0748485102771",
+      "name": "Century Corned Tuna Inasal 150g",
+      "category": "Canned Goods",
+      "price": 31.0
+    },
+    {
+      "barcode": "0748485102184",
+      "name": "Century Tuna Mayo Spread 85g",
+      "category": "Canned Goods",
+      "price": 23.0
+    },
+    {
+      "barcode": "0748485107639",
+      "name": "Century Bangus Sisig 150g",
+      "category": "Canned Goods",
+      "price": 31.0
+    },
+    {
+      "barcode": "0748485700052",
+      "name": "555 Tuna Flakes in Oil 155g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "0748485700014",
+      "name": "555 Tuna Adobo 155g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "0748485700038",
+      "name": "555 Tuna Spicy Caldereta 155g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "0748485700045",
+      "name": "555 Tuna Mechado 155g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "4800249006636",
+      "name": "San Marino Chili Corned Tuna 150g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800249008517",
+      "name": "San Marino Corned Tuna 85g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800249006612",
+      "name": "San Marino Corned Tuna 150g",
+      "category": "Canned Goods",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800249006650",
+      "name": "San Marino Corned Tuna 180g",
+      "category": "Canned Goods",
+      "price": 40.0
+    },
+    {
+      "barcode": "4800249006773",
+      "name": "San Marino Tuna Flakes 180g",
+      "category": "Canned Goods",
+      "price": 36.0
+    },
+    {
+      "barcode": "4800249038033",
+      "name": "San Marino Adobo 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4800249038057",
+      "name": "San Marino Afritada 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4800249038040",
+      "name": "San Marino Caldereta 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4800022230067",
+      "name": "Blue Bay Corned Tuna Original 85g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800022230081",
+      "name": "Blue Bay Corned Tuna Hot & Spicy 85g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "0748485708126",
+      "name": "Fresca Corned Tuna",
+      "category": "Canned Goods",
+      "price": 32.0
+    },
+    {
+      "barcode": "0748485900056",
+      "name": "Fresca Tuna Afritada 175g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "4800134200187",
+      "name": "Master Sardines in Tomato Sauce 155g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "0096785013298",
+      "name": "Saba Mackerel 155g",
+      "category": "Canned Goods",
+      "price": 35.0
+    },
+    {
+      "barcode": "096785010938",
+      "name": "Saba Squid 425g",
+      "category": "Canned Goods",
+      "price": 80.0
+    },
+    {
+      "barcode": "4808887010022",
+      "name": "Purefoods Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 78.0
+    },
+    {
+      "barcode": "4808887010077",
+      "name": "Purefoods Corned Beef Classic 150g (Easy Open)",
+      "category": "Canned Goods",
+      "price": 78.0
+    },
+    {
+      "barcode": "4800249909395",
+      "name": "CDO Karne Norte Classic 100g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800249908848",
+      "name": "CDO Karne Norte Classic 150g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "4800249044508",
+      "name": "CDO Karne Norte Hot & Spicy 150g",
+      "category": "Canned Goods",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800249011555",
+      "name": "Highlands Classic Corned Beef 100g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800249012033",
+      "name": "Highlands Corned Beef 180g",
+      "category": "Canned Goods",
+      "price": 68.0
+    },
+    {
+      "barcode": "4800066122212",
+      "name": "Holiday Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 32.0
+    },
+    {
+      "barcode": "4800527629649",
+      "name": "Young's Town Premium Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "4800249032604",
+      "name": "Highlands Gold Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 78.0
+    },
+    {
+      "barcode": "4800249019667",
+      "name": "Highlands Gold Corned Beef 320g",
+      "category": "Canned Goods",
+      "price": 145.0
+    },
+    {
+      "barcode": "4800249046922",
+      "name": "CDO Corned Beef Cheesy & Creamy Pasta Sauce 260g",
+      "category": "Condiments",
+      "price": 75.0
+    },
+    {
+      "barcode": "4800249043372",
+      "name": "CDO Chicken Loaf 150g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "0075069270015",
+      "name": "MaLing Luncheon Meat 340g",
+      "category": "Canned Goods",
+      "price": 115.0
+    },
+    {
+      "barcode": "6902131111027",
+      "name": "MaLing Luncheon Meat 397g",
+      "category": "Canned Goods",
+      "price": 125.0
+    },
+    {
+      "barcode": "037600221214",
+      "name": "SPAM Hot & Spicy 340g",
+      "category": "Canned Goods",
+      "price": 225.0
+    },
+    {
+      "barcode": "0842552000622",
+      "name": "Ox & Palm Corned Beef",
+      "category": "Canned Goods",
+      "price": 240.0
+    },
+    {
+      "barcode": "0748485400617",
+      "name": "Angel Evaporated Filled Milk 370ml",
+      "category": "Drinks",
+      "price": 42.0
+    },
+    {
+      "barcode": "0748485400860",
+      "name": "Angel Evaporada 360ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "0748485401225",
+      "name": "Angel Kremdensada 410ml",
+      "category": "Drinks",
+      "price": 62.0
+    },
+    {
+      "barcode": "4800022940676",
+      "name": "Birch Tree Fortified Powdered Milk 660g",
+      "category": "Drinks",
+      "price": 215.0
+    },
+    {
+      "barcode": "0748485401492",
+      "name": "Birch Tree Milk 33g",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "0748485401508",
+      "name": "Birch Tree Fortified Powdered Milk Drink 300g",
+      "category": "Drinks",
+      "price": 125.0
+    },
+    {
+      "barcode": "4800361419284",
+      "name": "Nestle Milk Maid Full Cream 300mL",
+      "category": "Drinks",
+      "price": 87.0
+    },
+    {
+      "barcode": "4800361423564",
+      "name": "Nestle All Purpose Cream 250mL",
+      "category": "Condiments",
+      "price": 72.0
+    },
+    {
+      "barcode": "4800361061322",
+      "name": "Nestle All Purpose Cream 250mL (Alt)",
+      "category": "Condiments",
+      "price": 72.0
+    },
+    {
+      "barcode": "014285003250",
+      "name": "UFC Tamis Anghang Banana Catsup Pouch 320g",
+      "category": "Condiments",
+      "price": 35.0
+    },
+    {
+      "barcode": "014285003045",
+      "name": "UFC Banana Catsup Tamis-Anghang 1kg",
+      "category": "Condiments",
+      "price": 95.0
+    },
+    {
+      "barcode": "014285000051",
+      "name": "UFC Tamis Angas Hot & Spicy Banana Catsup 320g",
+      "category": "Condiments",
+      "price": 38.0
+    },
+    {
+      "barcode": "4801668609378",
+      "name": "UFC Banana Ketchup Rich Blend",
+      "category": "Condiments",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800024575487",
+      "name": "Del Monte Filipino Style Spaghetti Sauce 250g",
+      "category": "Condiments",
+      "price": 32.0
+    },
+    {
+      "barcode": "4800024580016",
+      "name": "Del Monte Filipino Style Spaghetti Sauce 500g",
+      "category": "Condiments",
+      "price": 66.0
+    },
+    {
+      "barcode": "4800024575500",
+      "name": "Del Monte Filipino Style Spaghetti Sauce 900g/1kg",
+      "category": "Condiments",
+      "price": 95.0
+    },
+    {
+      "barcode": "0748485801469",
+      "name": "Lucky 7 Carne Norte 100g",
+      "category": "Canned Goods",
+      "price": 21.0
+    },
+    {
+      "barcode": "0748485801728",
+      "name": "Lucky 7 Carne Norte 150g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "0748485803951",
+      "name": "Lucky 7 Carne Norte 210g",
+      "category": "Canned Goods",
+      "price": 36.0
+    },
+    {
+      "barcode": "0748485802824",
+      "name": "Lucky 7 Carne Norte 260g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "0748485802848",
+      "name": "Lucky 7 Beef Loaf 100g",
+      "category": "Canned Goods",
+      "price": 16.0
+    },
+    {
+      "barcode": "0748485802831",
+      "name": "Lucky 7 Beef Loaf 150g",
+      "category": "Canned Goods",
+      "price": 23.0
+    },
+    {
+      "barcode": "0748485802862",
+      "name": "Lucky 7 Meat Loaf 100g",
+      "category": "Canned Goods",
+      "price": 16.0
+    },
+    {
+      "barcode": "0748485802855",
+      "name": "Lucky 7 Meat Loaf 150g",
+      "category": "Canned Goods",
+      "price": 23.0
+    },
+    {
+      "barcode": "0748485200101",
+      "name": "Lucky 7 Sardines in Tomato Sauce (Green) 155g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "0748485200118",
+      "name": "Lucky 7 Hot Sardines in Tomato Sauce (Red) 155g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4806504710119",
+      "name": "Mega Sardines in Tomato Sauce (Green) 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "4806504710126",
+      "name": "Mega Sardines with Chili (Red) 155g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "4806504716241",
+      "name": "Mega Premium Sardines in Tomato Sauce & Oil 225g",
+      "category": "Canned Goods",
+      "price": 146.0
+    },
+    {
+      "barcode": "4806504710256",
+      "name": "Mega Mackerel in Tomato Sauce (Green) 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4806504710836",
+      "name": "Mega Mackerel in Tomato Sauce (Green) 425g",
+      "category": "Canned Goods",
+      "price": 68.0
+    },
+    {
+      "barcode": "4806504710140",
+      "name": "Mega Mackerel in Natural Oil 200g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "4806504710850",
+      "name": "Mega Mackerel in Natural Oil 425g",
+      "category": "Canned Goods",
+      "price": 70.0
+    },
+    {
+      "barcode": "4806504710287",
+      "name": "Mega Squid in Soy Sauce Hot & Spicy 155g",
+      "category": "Canned Goods",
+      "price": 40.0
+    },
+    {
+      "barcode": "4806504710218",
+      "name": "Mega Squid in Soy Sauce Hot & Spicy 425g",
+      "category": "Canned Goods",
+      "price": 105.0
+    },
+    {
+      "barcode": "4806504712045",
+      "name": "Mega Tuna Flakes in Oil 155g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4806504712052",
+      "name": "Mega Tuna Flakes Hot & Spicy 155g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4806504712083",
+      "name": "Mega Tuna Flakes Spanish Style 155g",
+      "category": "Canned Goods",
+      "price": 42.0
+    },
+    {
+      "barcode": "4806504721009",
+      "name": "Mega Tuna Flakes in Oil 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504721016",
+      "name": "Mega Tuna Flakes Hot & Spicy 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504721023",
+      "name": "Mega Tuna Flakes Sweet & Spicy 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504721030",
+      "name": "Mega Tuna Flakes Spanish Style 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504712151",
+      "name": "Mega Tuna Flakes Smokey BBQ 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504712144",
+      "name": "Mega Tuna Flakes Spicy Lemon 180g",
+      "category": "Canned Goods",
+      "price": 55.0
+    },
+    {
+      "barcode": "4806504712168",
+      "name": "Mega Mama Tuna Flakes in Oil 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4806504712175",
+      "name": "Mega Mama Tuna Hot & Spicy 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4806504712199",
+      "name": "Mega Mama Tuna Afritada 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "4806504712182",
+      "name": "Mega Mama Tuna Caldereta 155g",
+      "category": "Canned Goods",
+      "price": 27.0
+    },
+    {
+      "barcode": "4800527123055",
+      "name": "Young's Town Sardines with Chili (Red) 155g",
+      "category": "Canned Goods",
+      "price": 26.0
+    },
+    {
+      "barcode": "0748485801803",
+      "name": "Argentina Corned Beef 100g",
+      "category": "Canned Goods",
+      "price": 31.0
+    },
+    {
+      "barcode": "0748485800011",
+      "name": "Argentina Corned Beef 175g",
+      "category": "Canned Goods",
+      "price": 45.0
+    },
+    {
+      "barcode": "0748485800479",
+      "name": "Argentina Corned Beef Hot & Spicy 175g",
+      "category": "Canned Goods",
+      "price": 46.0
+    },
+    {
+      "barcode": "0748485800035",
+      "name": "Argentina Corned Beef 260g",
+      "category": "Canned Goods",
+      "price": 62.0
+    },
+    {
+      "barcode": "0748485801582",
+      "name": "Argentina Chunky Corned Beef 150g",
+      "category": "Canned Goods",
+      "price": 48.0
+    },
+    {
+      "barcode": "0748485803166",
+      "name": "Argentina Corned Beef 340g",
+      "category": "Canned Goods",
+      "price": 95.0
+    },
+    {
+      "barcode": "0748485803197",
+      "name": "Argentina Chunky Corned Beef 340g",
+      "category": "Canned Goods",
+      "price": 110.0
+    },
+    {
+      "barcode": "0748485800738",
+      "name": "Argentina Beef Loaf 150g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "0748485801483",
+      "name": "Argentina Beef Loaf Hot & Spicy 150g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "0748485800110",
+      "name": "Argentina Beef Loaf 250g",
+      "category": "Canned Goods",
+      "price": 36.0
+    },
+    {
+      "barcode": "0748485801490",
+      "name": "Argentina Meat Loaf 150g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800110066226",
+      "name": "Swift Meat Loaf 150g",
+      "category": "Canned Goods",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800110031927",
+      "name": "Swift Vienna Sausage 155g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "4800249003567",
+      "name": "CDO Luncheon Meat Chinese Style 350g",
+      "category": "Canned Goods",
+      "price": 85.0
+    },
+    {
+      "barcode": "0037600349536",
+      "name": "SPAM Classic Luncheon Meat 340g",
+      "category": "Canned Goods",
+      "price": 215.0
+    },
+    {
+      "barcode": "0039000086653",
+      "name": "Libby's Vienna Sausage Original 130g",
+      "category": "Canned Goods",
+      "price": 58.0
+    },
+    {
+      "barcode": "0039000086646",
+      "name": "Libby's Vienna Sausage Chicken 130g",
+      "category": "Canned Goods",
+      "price": 58.0
+    },
+    {
+      "barcode": "4808887119480",
+      "name": "Purefoods Sizzling Sisig 150g",
+      "category": "Canned Goods",
+      "price": 58.0
+    },
+    {
+      "barcode": "4805885171007",
+      "name": "Reno Liver Spread 85g",
+      "category": "Canned Goods",
+      "price": 38.0
+    },
+    {
+      "barcode": "4805885172004",
+      "name": "Reno Liver Spread 230g",
+      "category": "Canned Goods",
+      "price": 78.0
+    },
+    {
+      "barcode": "4800022100070",
+      "name": "Hunt's Pork & Beans 175g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "4800249907056",
+      "name": "CDO Pork & Beans 165g",
+      "category": "Canned Goods",
+      "price": 28.0
+    },
+    {
+      "barcode": "4806030206049",
+      "name": "Jolly Shiitake Sliced Mushrooms 198g",
+      "category": "Canned Goods",
+      "price": 52.0
+    },
+    {
+      "barcode": "4800575143685",
+      "name": "Alaska Condensada 300ml",
+      "category": "Drinks",
+      "price": 52.0
+    },
+    {
+      "barcode": "4800575143371",
+      "name": "Alaska Condensada 545g",
+      "category": "Drinks",
+      "price": 85.0
+    },
+    {
+      "barcode": "4800361393683",
+      "name": "Nescafe Classic Instant Coffee Pouch 80g",
+      "category": "Drinks",
+      "price": 110.0
+    },
+    {
+      "barcode": "4800361339568",
+      "name": "Nescafe Classic Stick 1.9g",
+      "category": "Drinks",
+      "price": 3.0
+    },
+    {
+      "barcode": "4800361416726",
+      "name": "Nescafe Creamy White Twin Pack 52g",
+      "category": "Drinks",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800361421959",
+      "name": "Milo Activ-Go Powder 150g",
+      "category": "Drinks",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800361410816",
+      "name": "Bear Brand Fortified Milk 33g",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800361410892",
+      "name": "Bear Brand Fortified Milk 300g",
+      "category": "Drinks",
+      "price": 125.0
+    },
+    {
+      "barcode": "4800361396677",
+      "name": "Bear Brand Adult Plus 33g",
+      "category": "Drinks",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800361001809",
+      "name": "Bear Brand Sterilized Milk 155ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800361331500",
+      "name": "Bear Brand Sterilized Milk 200ml",
+      "category": "Drinks",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800575144095",
+      "name": "Alaska Condensada Ube-Macapuno 300ml",
+      "category": "Drinks",
+      "price": 58.0
+    },
+    {
+      "barcode": "4800575144545",
+      "name": "Alaska Crema All-Purpose Cream 135ml",
+      "category": "Condiments",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800575430259",
+      "name": "Alaska Fresh Milk 200ml",
+      "category": "Drinks",
+      "price": 30.0
+    },
+    {
+      "barcode": "4801981127177",
+      "name": "Coca-Cola Swakto 190ml",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4801981127184",
+      "name": "Coca-Cola Zero Sugar 190ml",
+      "category": "Drinks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4801981127191",
+      "name": "Sprite Swakto 190ml",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4801981112005",
+      "name": "Coca-Cola 2L",
+      "category": "Drinks",
+      "price": 90.0
+    },
+    {
+      "barcode": "4801981112227",
+      "name": "Sprite 2L",
+      "category": "Drinks",
+      "price": 90.0
+    },
+    {
+      "barcode": "4801981110100",
+      "name": "Royal Tru-Orange Can 320ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4801981120109",
+      "name": "Royal Tru-Orange PET 500ml",
+      "category": "Drinks",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800016052774",
+      "name": "C2 Apple Green Tea 1L",
+      "category": "Drinks",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800016027307",
+      "name": "C2 Green Tea 455ml",
+      "category": "Drinks",
+      "price": 32.0
+    },
+    {
+      "barcode": "4800611223579",
+      "name": "Cobra Energy Drink Plus Smart 350ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4803925033667",
+      "name": "Mountain Dew Zero Can 320ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4800049720107",
+      "name": "Nature's Spring Drinking Water 350ml",
+      "category": "Drinks",
+      "price": 12.0
+    },
+    {
+      "barcode": "4800016644504",
+      "name": "Piattos Cheese Potato Chips 85g",
+      "category": "Snacks",
+      "price": 45.0
+    },
+    {
+      "barcode": "4800016666261",
+      "name": "Nova Multigrain Classic Crunch 85g",
+      "category": "Snacks",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800016666230",
+      "name": "Nova Sweet Chili 85g",
+      "category": "Snacks",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800216128460",
+      "name": "Clover Chips Chili & Cheese 85g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016643095",
+      "name": "Chippy Barbecue 110g",
+      "category": "Snacks",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800016661006",
+      "name": "Roller Coaster Cheese 85g",
+      "category": "Snacks",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800016603266",
+      "name": "Vcut Potato Chips Cheese 60g",
+      "category": "Snacks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4800016603259",
+      "name": "Vcut Potato Chips Cheese 25g",
+      "category": "Snacks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800194117425",
+      "name": "Oishi Ridges Potato Chips Cheese 22g",
+      "category": "Snacks",
+      "price": 9.0
+    },
+    {
+      "barcode": "4800194116237",
+      "name": "Oishi Potato Fries Plain Salted 21g",
+      "category": "Snacks",
+      "price": 8.0
+    },
+    {
+      "barcode": "4800194151320",
+      "name": "Oishi Pillows Ube-Filled Crackers 38g",
+      "category": "Snacks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800010075076",
+      "name": "Jack 'n Jill Cream-O Vanilla Cream-Filled Cookies 90g",
+      "category": "Snacks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800092113246",
+      "name": "Rebisco Cream-Filled Crackers 30g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092113253",
+      "name": "Rebisco Choco Cream-Filled Sandwich 32g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092113260",
+      "name": "Rebisco Strawberry Cream-Filled Sandwich 32g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092550089",
+      "name": "Rebisco Cupp Keyk Cheezy Cheese 33g",
+      "category": "Snacks",
+      "price": 12.0
+    },
+    {
+      "barcode": "0750515018105",
+      "name": "SkyFlakes Crackers Tub 850g",
+      "category": "Snacks",
+      "price": 225.0
+    },
+    {
+      "barcode": "0750515018402",
+      "name": "SkyFlakes Crackers 25g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092550904",
+      "name": "Fudgee Barr Chocolate",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800527795221",
+      "name": "Young's Town Beef Loaf 150g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800527695224",
+      "name": "Young's Town Meat Loaf 155g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800092113338",
+      "name": "Rebisco Crackers Plain 33g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "0748485400716",
+      "name": "Angel Evaporada 410ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "0748485401386",
+      "name": "Angel All Purpose Creamer 370ml",
+      "category": "Drinks",
+      "price": 62.0
+    },
+    {
+      "barcode": "4801668601914",
+      "name": "Datu Puti Vinegar 1 Gallon (3.785L)",
+      "category": "Condiments",
+      "price": 180.0
+    },
+    {
+      "barcode": "4800344003622",
+      "name": "Silver Swan Cane Vinegar 1L",
+      "category": "Condiments",
+      "price": 48.0
+    },
+    {
+      "barcode": "4800344009969",
+      "name": "Silver Swan Patis 100ml",
+      "category": "Condiments",
+      "price": 16.0
+    },
+    {
+      "barcode": "4801668606117",
+      "name": "Mang Tomas Hot & Spicy 80g",
+      "category": "Condiments",
+      "price": 20.0
+    },
+    {
+      "barcode": "4800888603692",
+      "name": "Knorr Sinigang sa Sampalok Mix 11g",
+      "category": "Condiments",
+      "price": 12.0
+    },
+    {
+      "barcode": "4800888600806",
+      "name": "Knorr Sinigang sa Sampalok Mix 40g",
+      "category": "Condiments",
+      "price": 32.0
+    },
+    {
+      "barcode": "4804880213217",
+      "name": "Baguio Cooking Oil Pouch 1L",
+      "category": "Condiments",
+      "price": 145.0
+    },
+    {
+      "barcode": "4902430495042",
+      "name": "Safeguard Classic Beige Soap 85g",
+      "category": "Household",
+      "price": 38.0
+    },
+    {
+      "barcode": "8850006323687",
+      "name": "Colgate Cool Menthol Fresh 125g",
+      "category": "Household",
+      "price": 95.0
+    },
+    {
+      "barcode": "4800888143389",
+      "name": "Rexona Men Ice Cool Roll-On 50ml",
+      "category": "Household",
+      "price": 135.0
+    },
+    {
+      "barcode": "4806504710232",
+      "name": "Mega Mackerel in Natural Oil 155g",
+      "category": "Canned Goods",
+      "price": 30.0
+    },
+    {
+      "barcode": "0748485900032",
+      "name": "Fresca Tuna Caldereta 175g",
+      "category": "Canned Goods",
+      "price": 34.0
+    },
+    {
+      "barcode": "0748485708065",
+      "name": "Fresca Tuna Afritada 100g",
+      "category": "Canned Goods",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800361420129",
+      "name": "Maggi Magic Sarap 55g",
+      "category": "Condiments",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800361328340",
+      "name": "Maggi Magic Sarap 100g",
+      "category": "Condiments",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800361420143",
+      "name": "Maggi Magic Sarap 150g",
+      "category": "Condiments",
+      "price": 80.0
+    },
+    {
+      "barcode": "4801668602027",
+      "name": "Datu Puti Soy Sauce 200ml",
+      "category": "Condiments",
+      "price": 14.0
+    },
+    {
+      "barcode": "4801668500286",
+      "name": "Datu Puti Soy Sauce 385ml",
+      "category": "Condiments",
+      "price": 24.0
+    },
+    {
+      "barcode": "4801668500224",
+      "name": "Datu Puti Soy Sauce 1L",
+      "category": "Condiments",
+      "price": 65.0
+    },
+    {
+      "barcode": "4801668601907",
+      "name": "Datu Puti Vinegar 1/2 Gal",
+      "category": "Condiments",
+      "price": 92.0
+    },
+    {
+      "barcode": "4801668605967",
+      "name": "Datu Puti Spicy Adobo Sauce 180ml",
+      "category": "Condiments",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800344001970",
+      "name": "Silver Swan Soy Sauce 385ml",
+      "category": "Condiments",
+      "price": 24.0
+    },
+    {
+      "barcode": "4800344001628",
+      "name": "Silver Swan Soy Sauce 1L",
+      "category": "Condiments",
+      "price": 65.0
+    },
+    {
+      "barcode": "4800344001222",
+      "name": "Silver Swan Soy Sauce 1/2 Gal",
+      "category": "Condiments",
+      "price": 120.0
+    },
+    {
+      "barcode": "4800344009419",
+      "name": "Silver Swan Patis (Fish Sauce) 350ml",
+      "category": "Condiments",
+      "price": 38.0
+    },
+    {
+      "barcode": "4808680230764",
+      "name": "Knorr Liquid Seasoning Original 130ml",
+      "category": "Condiments",
+      "price": 68.0
+    },
+    {
+      "barcode": "4801958390108",
+      "name": "Ajinomoto Crispy Fry Breading Mix Original 62g",
+      "category": "Condiments",
+      "price": 22.0
+    },
+    {
+      "barcode": "4801958391105",
+      "name": "Ajinomoto Crispy Fry Breading Mix Spicy 62g",
+      "category": "Condiments",
+      "price": 22.0
+    },
+    {
+      "barcode": "4801958392003",
+      "name": "Ajinomoto Crispy Fry Breading Mix Original 238g",
+      "category": "Condiments",
+      "price": 72.0
+    },
+    {
+      "barcode": "4801958395004",
+      "name": "Ajinomoto Crispy Fry Breading Mix Garlic 238g",
+      "category": "Condiments",
+      "price": 72.0
+    },
+    {
+      "barcode": "4801958846100",
+      "name": "Ajinomoto Ginisa Flavor Seasoning Mix 8g",
+      "category": "Condiments",
+      "price": 5.0
+    },
+    {
+      "barcode": "4801958911006",
+      "name": "Ajinomoto Ginisa Flavor Seasoning Mix 40g",
+      "category": "Condiments",
+      "price": 22.0
+    },
+    {
+      "barcode": "4804888809474",
+      "name": "Mama Sita's Oyster Sauce 30g Sachet",
+      "category": "Condiments",
+      "price": 12.0
+    },
+    {
+      "barcode": "0723450627992",
+      "name": "Mama Sita's Oyster Sauce Bottle",
+      "category": "Condiments",
+      "price": 65.0
+    },
+    {
+      "barcode": "4801668100264",
+      "name": "Mang Tomas All Around Sarsa Regular 325g",
+      "category": "Condiments",
+      "price": 38.0
+    },
+    {
+      "barcode": "4801668100288",
+      "name": "Mang Tomas Siga Hot & Spicy All Around Sarsa 330g",
+      "category": "Condiments",
+      "price": 40.0
+    },
+    {
+      "barcode": "4800024555496",
+      "name": "Del Monte Original Style Tomato Sauce 200g",
+      "category": "Condiments",
+      "price": 26.0
+    },
+    {
+      "barcode": "4800024556929",
+      "name": "Del Monte Original Style Tomato Sauce 250g",
+      "category": "Condiments",
+      "price": 32.0
+    },
+    {
+      "barcode": "0014285002376",
+      "name": "UFC Filipino Style Tomato Sauce 200g",
+      "category": "Condiments",
+      "price": 22.0
+    },
+    {
+      "barcode": "4804888999342",
+      "name": "Lorins Patis 150ml",
+      "category": "Condiments",
+      "price": 22.0
+    },
+    {
+      "barcode": "4800888607126",
+      "name": "Lady's Choice Real Mayonnaise 220ml",
+      "category": "Condiments",
+      "price": 115.0
+    },
+    {
+      "barcode": "4808680022178",
+      "name": "Lady's Choice Meaty Ham Spread 220ml",
+      "category": "Condiments",
+      "price": 105.0
+    },
+    {
+      "barcode": "4808680653303",
+      "name": "Lady's Choice Sweet & Creamy Peanut Spread 340g",
+      "category": "Condiments",
+      "price": 145.0
+    },
+    {
+      "barcode": "48037433",
+      "name": "Star Margarine Sweet Blend (Pink) 100g",
+      "category": "Condiments",
+      "price": 45.0
+    },
+    {
+      "barcode": "4902430790338",
+      "name": "Joy Dishwashing Liquid Kalamansi 20ml Sachet",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4902430789974",
+      "name": "Joy Dishwashing Liquid Lemon 40ml Sachet",
+      "category": "Household",
+      "price": 14.0
+    },
+    {
+      "barcode": "4902430389549",
+      "name": "Joy Dishwashing Liquid Antibac 18ml Sachet",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4902430389556",
+      "name": "Joy Dishwashing Liquid Antibac 36ml Sachet",
+      "category": "Household",
+      "price": 14.0
+    },
+    {
+      "barcode": "4902430278119",
+      "name": "Tide Long Bar Original Scent 380g",
+      "category": "Household",
+      "price": 44.0
+    },
+    {
+      "barcode": "4902430411509",
+      "name": "Tide Long Bar Nature with Downy 380g",
+      "category": "Household",
+      "price": 44.0
+    },
+    {
+      "barcode": "4902430639941",
+      "name": "Tide Powder with Downy Garden Bloom 47g",
+      "category": "Household",
+      "price": 10.0
+    },
+    {
+      "barcode": "8934868151111",
+      "name": "Surf Fabcon Magical Bloom 69ml",
+      "category": "Household",
+      "price": 12.0
+    },
+    {
+      "barcode": "8934868176770",
+      "name": "Surf Fabcon Charcoal Fresh 69ml",
+      "category": "Household",
+      "price": 12.0
+    },
+    {
+      "barcode": "4902430803724",
+      "name": "Safeguard Lemon Fresh Bar Soap 115g",
+      "category": "Household",
+      "price": 52.0
+    },
+    {
+      "barcode": "48025522",
+      "name": "Maggi Magic Sarap All-in-One Seasoning 8g",
+      "category": "Condiments",
+      "price": 6.0
+    },
+    {
+      "barcode": "4902430764902",
+      "name": "Ariel Power Gel with Downy Passion 60g",
+      "category": "Household",
+      "price": 15.0
+    },
+    {
+      "barcode": "4902430768917",
+      "name": "Ariel Oxybleach Golden Bloom 70g",
+      "category": "Household",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800016021039",
+      "name": "Great Taste White Coffee Mix 30g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800016022210",
+      "name": "Great Taste White Caramel Coffee Mix 30g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800016022180",
+      "name": "Great Taste White Crema Twin Pack 50g",
+      "category": "Drinks",
+      "price": 16.0
+    },
+    {
+      "barcode": "8998666004031",
+      "name": "Kopiko Brown Coffee Mix 27.5g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "8998666002181",
+      "name": "Kopiko Blanca Creamy Coffee Mix 30g",
+      "category": "Drinks",
+      "price": 11.0
+    },
+    {
+      "barcode": "8998666001726",
+      "name": "Kopiko Blanca Twin Pack 58g",
+      "category": "Drinks",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800361403764",
+      "name": "Nescafe Original Complete Coffee Mix 28g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800361415347",
+      "name": "Nescafe Original Twin Pack 56g",
+      "category": "Drinks",
+      "price": 17.0
+    },
+    {
+      "barcode": "4800361393096",
+      "name": "Nescafe Creamy White Coffee Mix 29g",
+      "category": "Drinks",
+      "price": 11.0
+    },
+    {
+      "barcode": "4800361339186",
+      "name": "Nescafe Classic Instant Coffee Refill 20g",
+      "category": "Drinks",
+      "price": 30.0
+    },
+    {
+      "barcode": "4800361393645",
+      "name": "Nescafe Classic Instant Coffee Pouch 40g",
+      "category": "Drinks",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800361383301",
+      "name": "Milo Activ-Go Choco Malt Sachet 22g",
+      "category": "Drinks",
+      "price": 11.0
+    },
+    {
+      "barcode": "4800361415293",
+      "name": "Milo Activ-Go Twin Pack 48g",
+      "category": "Drinks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016644801",
+      "name": "Piattos Cheese 40g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016633621",
+      "name": "Piattos Nacho Pizza 40g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016678226",
+      "name": "Piattos Cheddar & Sour Cream 40g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016677328",
+      "name": "Piattos Four Cheese 85g",
+      "category": "Snacks",
+      "price": 40.0
+    },
+    {
+      "barcode": "4800016663802",
+      "name": "Nova Country Cheddar 40g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016604225",
+      "name": "Nova Homestyle BBQ 40g",
+      "category": "Snacks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800016663505",
+      "name": "Nova Country Cheddar 78g",
+      "category": "Snacks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4891208040143",
+      "name": "Oishi Prawn Crackers Original 30g",
+      "category": "Snacks",
+      "price": 12.0
+    },
+    {
+      "barcode": "4800194136648",
+      "name": "Oishi Fishda Fish Kropeck 22g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800194153225",
+      "name": "Oishi Bread Pan Cheese & Onion 24g",
+      "category": "Snacks",
+      "price": 12.0
+    },
+    {
+      "barcode": "0750515017429",
+      "name": "M.Y. San Fita Crackers 30g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092120329",
+      "name": "Rebisco Hansel Plain Crackers 32g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092113291",
+      "name": "Rebisco Hansel Mocha Sandwich 31g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800092113345",
+      "name": "Rebisco Crackers Whole Wheat 32g",
+      "category": "Snacks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800016552250",
+      "name": "Nissin Cup Noodles Bulalo 60g",
+      "category": "Noodles",
+      "price": 35.0
+    },
+    {
+      "barcode": "4800016552274",
+      "name": "Nissin Cup Noodles Bulalo Mini 40g",
+      "category": "Noodles",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800016552106",
+      "name": "Nissin Cup Noodles Beef Mini 40g",
+      "category": "Noodles",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800016551857",
+      "name": "Nissin Cup Noodles Spicy Seafood Mini 40g",
+      "category": "Noodles",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800016551604",
+      "name": "Nissin Yakisoba Spicy Chicken 59g",
+      "category": "Noodles",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800016551611",
+      "name": "Nissin Yakisoba Savory Beef 59g",
+      "category": "Noodles",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800016560385",
+      "name": "Nissin Pasta Express Sweet Filipino 60g",
+      "category": "Noodles",
+      "price": 22.0
+    },
+    {
+      "barcode": "4804888889018",
+      "name": "Quickchow Instant Mami Chicken 55g",
+      "category": "Noodles",
+      "price": 12.0
+    },
+    {
+      "barcode": "4804888889025",
+      "name": "Quickchow Instant Mami Beef 55g",
+      "category": "Noodles",
+      "price": 12.0
+    },
+    {
+      "barcode": "4800110026497",
+      "name": "Ho-Mi Instant Mami Beef 55g",
+      "category": "Noodles",
+      "price": 13.0
+    },
+    {
+      "barcode": "4800110026923",
+      "name": "Ho-Mi Special Chicken 40g",
+      "category": "Noodles",
+      "price": 12.0
+    },
+    {
+      "barcode": "4806022901884",
+      "name": "Ho-Mi Chili Garlic Beef 55g",
+      "category": "Noodles",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800047840036",
+      "name": "Zonrox Bleach Original 250ml",
+      "category": "Household",
+      "price": 20.0
+    },
+    {
+      "barcode": "4800047840029",
+      "name": "Zonrox Bleach Original 500ml",
+      "category": "Household",
+      "price": 32.0
+    },
+    {
+      "barcode": "4800047840012",
+      "name": "Zonrox Bleach Original 1L",
+      "category": "Household",
+      "price": 52.0
+    },
+    {
+      "barcode": "4800047840265",
+      "name": "Zonrox Bleach Lemon 1L",
+      "category": "Household",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800047840579",
+      "name": "Zonrox Bleach Floral 1L",
+      "category": "Household",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800047820199",
+      "name": "Green Cross Isopropyl Alcohol 70% 250ml",
+      "category": "Household",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800047820014",
+      "name": "Green Cross Isopropyl Alcohol 70% 500ml",
+      "category": "Household",
+      "price": 95.0
+    },
+    {
+      "barcode": "4800047860027",
+      "name": "Green Cross Alcohol with Moisturizer 70% 150ml",
+      "category": "Household",
+      "price": 42.0
+    },
+    {
+      "barcode": "4800888189806",
+      "name": "Surf Powder Cherry Blossom 65g",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4800888183804",
+      "name": "Surf Powder Rose Fresh 65g",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4902430302432",
+      "name": "Downy Sunrise Fresh 400ml",
+      "category": "Household",
+      "price": 98.0
+    },
+    {
+      "barcode": "4902430358606",
+      "name": "Downy Passion 400ml",
+      "category": "Household",
+      "price": 98.0
+    },
+    {
+      "barcode": "4800888169716",
+      "name": "Sunsilk Smooth & Manageable Shampoo 15ml",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4800888139283",
+      "name": "Cream Silk Hair Fall Defense Conditioner 13ml",
+      "category": "Household",
+      "price": 9.0
+    },
+    {
+      "barcode": "8850006493038",
+      "name": "Palmolive Ultra Smooth Shampoo 15ml",
+      "category": "Household",
+      "price": 8.0
+    },
+    {
+      "barcode": "4902430698146",
+      "name": "Pantene Total Damage Care Shampoo 15ml",
+      "category": "Household",
+      "price": 9.0
+    },
+    {
+      "barcode": "4902430439992",
+      "name": "Safeguard Pure White Bar Soap 85g",
+      "category": "Household",
+      "price": 38.0
+    },
+    {
+      "barcode": "8850006493878",
+      "name": "Palmolive Naturals Soap Charcoal 55g",
+      "category": "Household",
+      "price": 22.0
+    },
+    {
+      "barcode": "4800011115061",
+      "name": "Bioderm Soap Bloom 135g",
+      "category": "Household",
+      "price": 48.0
+    },
+    {
+      "barcode": "4800011113968",
+      "name": "Bioderm Soap Coolness (Blue) 135g",
+      "category": "Household",
+      "price": 48.0
+    },
+    {
+      "barcode": "4806507831538",
+      "name": "Silka Green Papaya Soap 135g",
+      "category": "Household",
+      "price": 45.0
+    },
+    {
+      "barcode": "4806507835857",
+      "name": "Silka Whitening Soap Shea Butter 135g",
+      "category": "Household",
+      "price": 48.0
+    },
+    {
+      "barcode": "4801981118502",
+      "name": "Coca-Cola Mismo 290ml",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "4801981116072",
+      "name": "Coca-Cola Original Taste 1.5L",
+      "category": "Drinks",
+      "price": 78.0
+    },
+    {
+      "barcode": "4801981110001",
+      "name": "Coca-Cola Original Taste Can 320ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4801981120642",
+      "name": "Coca-Cola Zero Sugar 500ml",
+      "category": "Drinks",
+      "price": 44.0
+    },
+    {
+      "barcode": "4801981116645",
+      "name": "Coca-Cola Zero Sugar 1.5L",
+      "category": "Drinks",
+      "price": 78.0
+    },
+    {
+      "barcode": "4801981116966",
+      "name": "Coca-Cola Light 1.5L",
+      "category": "Drinks",
+      "price": 78.0
+    },
+    {
+      "barcode": "4801981118601",
+      "name": "Sprite Mismo 290ml",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "4801981116270",
+      "name": "Sprite Lemon-Lime 1.5L",
+      "category": "Drinks",
+      "price": 78.0
+    },
+    {
+      "barcode": "4801981194766",
+      "name": "Sprite Lemon+ Can 320ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4801981118571",
+      "name": "Royal Tru-Orange Mismo 290ml",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "4801981118519",
+      "name": "Royal Tru-Orange Mismo 250ml",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "4801981116171",
+      "name": "Royal Tru-Orange 1.5L",
+      "category": "Drinks",
+      "price": 78.0
+    },
+    {
+      "barcode": "4803925151101",
+      "name": "Pepsi Regular 1.5L",
+      "category": "Drinks",
+      "price": 75.0
+    },
+    {
+      "barcode": "4803925033773",
+      "name": "Pepsi Black Can 320ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "4803925033421",
+      "name": "Sting Energy Drink Strawberry 330ml",
+      "category": "Drinks",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800611546760",
+      "name": "Cobra Energy Drink Original 350ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800611112880",
+      "name": "Cobra Energy Drink Berry Blast 350ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4803925061134",
+      "name": "Gatorade Lemon Lime 500ml",
+      "category": "Drinks",
+      "price": 48.0
+    },
+    {
+      "barcode": "4803925061141",
+      "name": "Gatorade Blue Bolt No Sugar 500ml",
+      "category": "Drinks",
+      "price": 55.0
+    },
+    {
+      "barcode": "8997035563544",
+      "name": "Pocari Sweat Ion Supply Drink 350ml",
+      "category": "Drinks",
+      "price": 38.0
+    },
+    {
+      "barcode": "8997035600027",
+      "name": "Pocari Sweat Ion Supply Drink 500ml",
+      "category": "Drinks",
+      "price": 48.0
+    },
+    {
+      "barcode": "4800016068010",
+      "name": "C2 Solo Apple Green Tea 230ml",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800016052040",
+      "name": "C2 Apple Green Tea 355ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4800016052132",
+      "name": "C2 Apple Green Tea 500ml",
+      "category": "Drinks",
+      "price": 36.0
+    },
+    {
+      "barcode": "4804888800006",
+      "name": "Zest-O Orange Juice Drink 200ml",
+      "category": "Drinks",
+      "price": 12.0
+    },
+    {
+      "barcode": "4804888800143",
+      "name": "Zest-O Apple Juice Drink 200ml",
+      "category": "Drinks",
+      "price": 12.0
+    },
+    {
+      "barcode": "4804888901086",
+      "name": "Zest-O Choc-O Chocolate Milk Drink 250ml",
+      "category": "Drinks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800361388313",
+      "name": "Nestle Chuckie Chocolate Milk Drink 180ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "8996001600597",
+      "name": "Kopiko Lucky Day Iced Coffee 180ml",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "7622300601768",
+      "name": "Tang Pineapple Powdered Juice 19g",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "4808647310034",
+      "name": "Tang Orange Powdered Juice 125g",
+      "category": "Drinks",
+      "price": 125.0
+    },
+    {
+      "barcode": "4801981107971",
+      "name": "Wilkins Pure Purified Water 500ml",
+      "category": "Drinks",
+      "price": 15.0
+    },
+    {
+      "barcode": "4800014141081",
+      "name": "Summit Natural Drinking Water 500ml",
+      "category": "Drinks",
+      "price": 16.0
+    },
+    {
+      "barcode": "4800014144082",
+      "name": "Absolute Pure Distilled Water 500ml",
+      "category": "Drinks",
+      "price": 18.0
+    },
+    {
+      "barcode": "4800049720213",
+      "name": "Nature's Spring Distilled Water 500ml",
+      "category": "Drinks",
+      "price": 14.0
+    },
+    {
+      "barcode": "4800049720510",
+      "name": "Nature's Spring Drinking Water 1L",
+      "category": "Drinks",
+      "price": 26.0
+    },
+    {
+      "barcode": "4801032211046",
+      "name": "Red Horse Beer Stallion Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 65.0
+    },
+    {
+      "barcode": "4801032211077",
+      "name": "Red Horse Beer Bottle 500ml",
+      "category": "Liquor & Beer",
+      "price": 85.0
+    },
+    {
+      "barcode": "4801032215044",
+      "name": "Red Horse Beer Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 68.0
+    },
+    {
+      "barcode": "4801032215075",
+      "name": "Red Horse Beer Can 500ml",
+      "category": "Liquor & Beer",
+      "price": 90.0
+    },
+    {
+      "barcode": "4801032115078",
+      "name": "San Miguel Pale Pilsen King Can 500ml",
+      "category": "Liquor & Beer",
+      "price": 88.0
+    },
+    {
+      "barcode": "4801032741048",
+      "name": "San Mig Light Beer Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 62.0
+    },
+    {
+      "barcode": "4801032285047",
+      "name": "San Miguel Flavored Beer Apple Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 58.0
+    },
+    {
+      "barcode": "4801032285054",
+      "name": "San Miguel Flavored Beer Lemon Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 58.0
+    },
+    {
+      "barcode": "4801032281056",
+      "name": "San Miguel Flavored Beer Lemon Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 55.0
+    },
+    {
+      "barcode": "4801032168036",
+      "name": "San Miguel Premium All-Malt Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 72.0
+    },
+    {
+      "barcode": "4801032325057",
+      "name": "San Mig Hard Seltzer Citrus Mix Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 65.0
+    },
+    {
+      "barcode": "4800220531355",
+      "name": "Tanduay Ice Classic Alcomix 330ml",
+      "category": "Liquor & Beer",
+      "price": 55.0
+    },
+    {
+      "barcode": "4800220503253",
+      "name": "Tanduay Rhum 5 Years 375ml (Lapad)",
+      "category": "Liquor & Beer",
+      "price": 85.0
+    },
+    {
+      "barcode": "4800142110164",
+      "name": "Emperador Brandy Light 350ml",
+      "category": "Liquor & Beer",
+      "price": 82.0
+    },
+    {
+      "barcode": "4800142110102",
+      "name": "Emperador Brandy Light 1L",
+      "category": "Liquor & Beer",
+      "price": 195.0
+    },
+    {
+      "barcode": "4800142110140",
+      "name": "Emperador Brandy Light 1.5L",
+      "category": "Liquor & Beer",
+      "price": 285.0
+    },
+    {
+      "barcode": "4800142118283",
+      "name": "Emperador Brandy Double Light 750ml",
+      "category": "Liquor & Beer",
+      "price": 165.0
+    },
+    {
+      "barcode": "4800142118290",
+      "name": "Emperador Brandy Double Light 1L",
+      "category": "Liquor & Beer",
+      "price": 205.0
+    },
+    {
+      "barcode": "4800130855824",
+      "name": "GSM Blue Gin Pomelo 700ml",
+      "category": "Liquor & Beer",
+      "price": 155.0
+    },
+    {
+      "barcode": "4800130955715",
+      "name": "GSM Blue Margarita 700ml",
+      "category": "Liquor & Beer",
+      "price": 155.0
+    },
+    {
+      "barcode": "4800130728128",
+      "name": "GSM Blue Mojito 700ml",
+      "category": "Liquor & Beer",
+      "price": 155.0
+    },
+    {
+      "barcode": "4800130121097",
+      "name": "Primera Light Brandy 750ml",
+      "category": "Liquor & Beer",
+      "price": 165.0
+    },
+    {
+      "barcode": "4800130929815",
+      "name": "Primera Light Premium Brandy 1L",
+      "category": "Liquor & Beer",
+      "price": 210.0
+    },
+    {
+      "barcode": "8410028900077",
+      "name": "Alfonso I Light Brandy 700ml",
+      "category": "Liquor & Beer",
+      "price": 335.0
+    },
+    {
+      "barcode": "8410028905577",
+      "name": "Alfonso Light Sherry Oak Cask Brandy 1.5L",
+      "category": "Liquor & Beer",
+      "price": 695.0
+    },
+    {
+      "barcode": "8410162100241",
+      "name": "Fundador Ultra Smooth Brandy 1L",
+      "category": "Liquor & Beer",
+      "price": 520.0
+    },
+    {
+      "barcode": "8410162100258",
+      "name": "Fundador Light Brandy 1.75L",
+      "category": "Liquor & Beer",
+      "price": 820.0
+    },
+    {
+      "barcode": "8410024001723",
+      "name": "Fundador Brandy 36% 1.75L",
+      "category": "Liquor & Beer",
+      "price": 895.0
+    },
+    {
+      "barcode": "4800130100023",
+      "name": "Ginebra San Miguel Gin Round 350ml (Bilog)",
+      "category": "Liquor & Beer",
+      "price": 65.0
+    },
+    {
+      "barcode": "4800130100030",
+      "name": "Ginebra San Miguel Gin Round 350ml (Alt)",
+      "category": "Liquor & Beer",
+      "price": 65.0
+    },
+    {
+      "barcode": "4801032111049",
+      "name": "San Miguel Pale Pilsen Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 62.0
+    },
+    {
+      "barcode": "4801032112046",
+      "name": "San Miguel Pale Pilsen Grande Bottle 1L",
+      "category": "Liquor & Beer",
+      "price": 130.0
+    },
+    {
+      "barcode": "4801032271057",
+      "name": "San Mig Light Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 65.0
+    },
+    {
+      "barcode": "4801032141046",
+      "name": "San Miguel Super Dry Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 75.0
+    },
+    {
+      "barcode": "4801032221045",
+      "name": "San Miguel Cerveza Negra Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 70.0
+    },
+    {
+      "barcode": "4801032303055",
+      "name": "Smirnoff Mule Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 62.0
+    },
+    {
+      "barcode": "4800142110256",
+      "name": "Emperador Solera Brandy 750ml",
+      "category": "Liquor & Beer",
+      "price": 195.0
+    },
+    {
+      "barcode": "4800220501105",
+      "name": "Tanduay Select Rum 750ml",
+      "category": "Liquor & Beer",
+      "price": 160.0
+    },
+    {
+      "barcode": "4800130510129",
+      "name": "Gilbey's Gin 700ml",
+      "category": "Liquor & Beer",
+      "price": 150.0
+    },
+    {
+      "barcode": "4801032280059",
+      "name": "San Miguel Flavored Beer Apple Bottle 330ml",
+      "category": "Liquor & Beer",
+      "price": 55.0
+    },
+    {
+      "barcode": "4801032145051",
+      "name": "San Miguel Super Dry Can 330ml",
+      "category": "Liquor & Beer",
+      "price": 72.0
+    },
+    {
+      "barcode": "4801032275055",
+      "name": "San Mig Light Can 500ml",
+      "category": "Liquor & Beer",
+      "price": 88.0
+    },
+    {
+      "barcode": "8410162100234",
+      "name": "Fundador Light Brandy 750ml",
+      "category": "Liquor & Beer",
+      "price": 420.0
+    },
+    {
+      "barcode": "8410162001500",
+      "name": "Fundador Solera Reserva Brandy 700ml",
+      "category": "Liquor & Beer",
+      "price": 480.0
+    },
+    {
+      "barcode": "8410028900015",
+      "name": "Alfonso Light Brandy 1L",
+      "category": "Liquor & Beer",
+      "price": 450.0
+    },
+    {
+      "barcode": "4800220502102",
+      "name": "Tanduay Rhum 65 Dark 375ml (Lapad)",
+      "category": "Liquor & Beer",
+      "price": 75.0
+    },
+    {
+      "barcode": "4800220504106",
+      "name": "Tanduay White Rum 375ml (Lapad)",
+      "category": "Liquor & Beer",
+      "price": 75.0
+    },
+    {
+      "barcode": "4800130855725",
+      "name": "GSM Blue Light Gin 700ml",
+      "category": "Liquor & Beer",
+      "price": 150.0
+    },
+    {
+      "barcode": "4806526710012",
+      "name": "Don Papa Rum 700ml",
+      "category": "Liquor & Beer",
+      "price": 1250.0
+    },
+    {
+      "barcode": "4800361339681",
+      "name": "San Mig Coffee 3-in-1 Original 29g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800361339698",
+      "name": "San Mig Coffee 3-in-1 Brown 31g",
+      "category": "Drinks",
+      "price": 10.0
+    },
+    {
+      "barcode": "4800016021046",
+      "name": "Great Taste Double White Coffee Mix 30g",
+      "category": "Drinks",
+      "price": 11.0
+    },
+    {
+      "barcode": "8998666001733",
+      "name": "Kopiko Blanca Coffee Mix Box 10s",
+      "category": "Drinks",
+      "price": 110.0
+    },
+    {
+      "barcode": "4800361393102",
+      "name": "Nescafe Original Complete Coffee Mix Box 10s",
+      "category": "Drinks",
+      "price": 110.0
+    },
+    {
+      "barcode": "4800361415309",
+      "name": "Milo Activ-Go Sachet Box 10s",
+      "category": "Drinks",
+      "price": 115.0
+    },
+    {
+      "barcode": "4800361410908",
+      "name": "Bear Brand Fortified Milk Powder 300g Box",
+      "category": "Drinks",
+      "price": 130.0
+    },
+    {
+      "barcode": "4800361388320",
+      "name": "Nestle Chuckie Chocolate Milk Drink 1L",
+      "category": "Drinks",
+      "price": 95.0
+    },
+    {
+      "barcode": "4800016052149",
+      "name": "C2 Apple Green Tea 1.5L",
+      "category": "Drinks",
+      "price": 68.0
+    },
+    {
+      "barcode": "4800016027314",
+      "name": "C2 Lemon Green Tea 455ml",
+      "category": "Drinks",
+      "price": 32.0
+    },
+    {
+      "barcode": "4801981112234",
+      "name": "Royal Tru-Orange 1.5L",
+      "category": "Drinks",
+      "price": 90.0
+    },
+    {
+      "barcode": "4801981116287",
+      "name": "Sprite Lemon-Lime 500ml",
+      "category": "Drinks",
+      "price": 35.0
+    },
+    {
+      "barcode": "4803925033780",
+      "name": "Mountain Dew Regular 1.5L",
+      "category": "Drinks",
+      "price": 75.0
+    },
+    {
+      "barcode": "4803925033438",
+      "name": "Sting Energy Drink Gold Rush 330ml",
+      "category": "Drinks",
+      "price": 25.0
+    },
+    {
+      "barcode": "4803925061158",
+      "name": "Gatorade Red Burst 500ml",
+      "category": "Drinks",
+      "price": 48.0
+    },
+    {
+      "barcode": "4800014141098",
+      "name": "Summit Natural Drinking Water 1L",
+      "category": "Drinks",
+      "price": 25.0
+    },
+    {
+      "barcode": "4800014144099",
+      "name": "Absolute Pure Distilled Water 1L",
+      "category": "Drinks",
+      "price": 28.0
+    },
+    {
+      "barcode": "4804888800013",
+      "name": "Zest-O Mango Juice Drink 200ml",
+      "category": "Drinks",
+      "price": 12.0
+    },
+    {
+      "barcode": "4804888800020",
+      "name": "Zest-O Calamansi Juice Drink 200ml",
+      "category": "Drinks",
+      "price": 12.0
+    },
+    {
+      "barcode": "7622300601775",
+      "name": "Tang Orange Powdered Juice 19g",
+      "category": "Drinks",
+      "price": 20.0
+    },
+    {
+      "barcode": "7622300601782",
+      "name": "Tang Grape Powdered Juice 19g",
+      "category": "Drinks",
+      "price": 20.0
+    }
+  ]
+}
