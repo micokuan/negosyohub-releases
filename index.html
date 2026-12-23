@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download NegosyoHub</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0B101E; color: #F8FAFC; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .card { background: #141B2D; border: 1px solid #232E47; border-radius: 20px; max-width: 420px; width: 100%; padding: 28px 22px; text-align: center; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+    .badge { display: inline-block; background: rgba(16,185,129,0.15); color: #34D399; border: 1px solid rgba(16,185,129,0.4); border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-size: 26px; margin-bottom: 8px; }
+    .sub { color: #94A3B8; font-size: 14px; line-height: 1.5; margin-bottom: 20px; }
+    .ref-box { background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.45); border-radius: 12px; padding: 14px; margin-bottom: 20px; display: none; }
+    .ref-label { color: #FBBF24; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .ref-code { font-size: 22px; font-weight: 800; letter-spacing: 2px; color: #FFFFFF; margin: 6px 0; }
+    .ref-note { color: #CBD5E1; font-size: 12px; }
+    .btn { display: block; width: 100%; background: #10B981; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 16px; padding: 15px; border-radius: 12px; border: none; cursor: pointer; margin-bottom: 10px; }
+    .btn:active { opacity: 0.9; }
+    .btn-secondary { display: block; width: 100%; background: #1E293B; color: #E2E8F0; border: 1px solid #334155; text-decoration: none; font-weight: 600; font-size: 14px; padding: 12px; border-radius: 12px; cursor: pointer; margin-bottom: 10px; }
+    .alt-links { margin-top: 14px; font-size: 12px; color: #94A3B8; }
+    .alt-links a { color: #34D399; text-decoration: none; margin: 0 6px; }
+    .steps { text-align: left; background: #0F172A; border-radius: 12px; padding: 14px; margin-top: 18px; font-size: 12px; color: #94A3B8; line-height: 1.6; }
+    .steps strong { color: #E2E8F0; }
+    .toast { font-size: 12px; color: #34D399; margin-top: 6px; min-height: 16px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge" id="versionBadge">NegosyoHub • Offline POS & Boarding</div>
+    <h1>NegosyoHub</h1>
+    <p class="sub">Offline-first Sari-Sari Store POS, Utang Ledger &amp; Boarding House Manager.</p>
+
+    <div class="ref-box" id="refBox">
+      <div class="ref-label">🎁 Friend Invite Bonus</div>
+      <div class="ref-code" id="refCodeText"></div>
+      <div class="ref-note">Send this code when activating Pro to get bonus days for you &amp; your friend.</div>
+    </div>
+
+    <a id="downloadBtn" class="btn" href="https://github.com/kuanmico9-hub/negosyohub-releases/releases/latest">
+      Download NegosyoHub
+    </a>
+    <button id="copyRefBtn" class="btn-secondary" style="display:none;" onclick="copyRef()">
+      Copy Referral Code
+    </button>
+    <div class="toast" id="toast"></div>
+
+    <div class="alt-links">
+      Other platforms:
+      <a id="androidLink" href="#">Android (.apk)</a> •
+      <a id="windowsLink" href="#">Windows (.msi)</a> •
+      <a id="linuxLink" href="#">Linux (.deb)</a>
+    </div>
+
+    <div class="steps">
+      <strong>Quick Install (Android):</strong><br/>
+      1. Tap <strong>Download NegosyoHub</strong> above.<br/>
+      2. Open the downloaded <strong>.apk</strong> file and allow "Install unknown apps" if asked.<br/>
+      3. Open the app — works 100% offline!
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const ref = (params.get('ref') || '').trim().toUpperCase();
+
+    if (ref) {
+      document.getElementById('refBox').style.display = 'block';
+      document.getElementById('copyRefBtn').style.display = 'block';
+      document.getElementById('refCodeText').textContent = ref;
+    }
+
+    function copyRef() {
+      if (!ref) return;
+      navigator.clipboard?.writeText(ref).then(() => {
+        document.getElementById('toast').textContent = 'Referral code ' + ref + ' copied!';
+      });
+    }
+
+    document.getElementById('downloadBtn').addEventListener('click', () => {
+      if (ref) copyRef();
+    });
+
+    const ua = navigator.userAgent.toLowerCase();
+    const isAndroid = ua.includes('android');
+    const isWindows = ua.includes('windows');
+
+    fetch('./version.json?t=' + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        if (data.latestVersionName) {
+          document.getElementById('versionBadge').textContent = 'NegosyoHub v' + data.latestVersionName + ' • Free Download';
+        }
+        document.getElementById('androidLink').href = data.androidUrl;
+        document.getElementById('windowsLink').href = data.windowsUrl;
+        document.getElementById('linuxLink').href = data.linuxUrl;
+
+        const btn = document.getElementById('downloadBtn');
+        if (isAndroid) {
+          btn.href = data.androidUrl;
+          btn.textContent = 'Download for Android (.apk)';
+        } else if (isWindows) {
+          btn.href = data.windowsUrl;
+          btn.textContent = 'Download for Windows (.msi)';
+        } else {
+          btn.href = data.linuxUrl;
+          btn.textContent = 'Download for Linux (.deb)';
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
