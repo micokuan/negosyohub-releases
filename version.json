@@ -2,7 +2,7 @@
   "latestVersionCode": 1,
   "latestVersionName": "1.0.0",
   "changelog": "Initial release of NegosyoHub v1.0.",
-  "androidUrl": "https://github.com/kuanmico9-hub/negosyohub-releases/releases/latest",
-  "windowsUrl": "https://github.com/kuanmico9-hub/negosyohub-releases/releases/latest",
-  "linuxUrl": "https://github.com/kuanmico9-hub/negosyohub-releases/releases/latest"
+  "androidUrl": "https://github.com/micokuan/negosyohub-releases/releases/latest/download/NegosyoHub.apk",
+  "windowsUrl": "https://github.com/micokuan/negosyohub-releases/releases/latest/download/NegosyoHub.msi",
+  "linuxUrl": "https://github.com/micokuan/negosyohub-releases/releases/latest/download/NegosyoHub.deb"
 }
